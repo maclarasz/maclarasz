@@ -6,10 +6,10 @@ soluções que economizam tempo de verdade.
 
 ## O que eu faço
 
-- 🤖 Automação de processos e relatórios
-- 📊 Dashboards interativos com Streamlit
-- 🔍 Web scraping e coleta de dados
-- 🔗 Integração com APIs
+- Automação de processos e relatórios
+- Dashboards interativos com Streamlit
+- Web scraping e coleta de dados
+- Integração com APIs
 
 ## Tecnologias
 
@@ -20,8 +20,5 @@ soluções que economizam tempo de verdade.
 
 ## Vamos conversar?
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/maclarasz/)
-- 📧 maclaraszsilva@gmail.com
-
----
-⚡ Atualmente disponível para projetos freelance.
+- [LinkedIn](https://www.linkedin.com/in/maclarasz/)
+- maclaraszsilva@gmail.com
